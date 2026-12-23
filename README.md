@@ -12,7 +12,7 @@ I spend most of my cycles reverse-engineering proprietary GPUs, decapping chips 
 
 ```text
 +-------------------------------------------------------------------+
-| HOST: CIPHER_NULL (v2.4-RS)          LOC: 44.7866° N, 20.4489° E  |
+| HOST: CIPHER_NULL (v2.4-RS)                                       |
 +---------------------------------+---------------------------------+
 | SILICON CORE (50%)              | BIOLOGICAL HOST (50%)           |
 +---------------------------------+---------------------------------+
